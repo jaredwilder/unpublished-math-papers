@@ -1,155 +1,76 @@
 # Public mathematics archive
 
-**Author:** Jared Wilder  
-**First public timestamp:** 2026-09-10  
-**Release-day expansion:** 2026-09-11  
-**Routing/source-state refresh:** 2026-09-14
+A broad archive of pure-mathematics manuscripts, source packets, computations, and historical research material by Jared Wilder.
 
-This repository is the **provenance and intake archive** for pure mathematics extracted from a much larger research estate.
+For subjects that now have dedicated repositories, use the focused repository as the main reading surface. This archive preserves earlier source material and work that has not yet been separated into its own project.
 
-It is intentionally broad. It is **not** the permanent canonical home for every subject inside it.
+## Major subject repositories
 
-For organization decisions, start with [`SUBJECT-ROUTING.md`](SUBJECT-ROUTING.md). A mathematician looking for a finished result should prefer the focused subject repository when one is listed there; the copy here preserves extraction chronology, historical bytes, and material still awaiting promotion.
+| subject | repository |
+|---|---|
+| Erdős #902 / Schütte tournaments | [`erdos902`](https://github.com/jaredwilder/erdos902) |
+| Erdős #595 / triangle-cover number | [`erdos595-barrier-tower`](https://github.com/jaredwilder/erdos595-barrier-tower) |
+| Fiber coherence and cycle rank | [`fiber-coherence-cycle-rank`](https://github.com/jaredwilder/fiber-coherence-cycle-rank) |
+| Erdős–Gyárfás power-of-two cycles | [`erdos-gyarfas-power-of-two-cycles`](https://github.com/jaredwilder/erdos-gyarfas-power-of-two-cycles) |
+| Caccetta–Häggkvist | [`caccetta-haggkvist-triangles`](https://github.com/jaredwilder/caccetta-haggkvist-triangles) |
+| Induced-`P6` Erdős–Hajnal | [`p6-erdos-hajnal`](https://github.com/jaredwilder/p6-erdos-hajnal) |
+| Diagonal Ramsey growth | [`diagonal-ramsey-corridor`](https://github.com/jaredwilder/diagonal-ramsey-corridor) |
+| Erdős #142 / progression-free sets | [`erdos142-progression-free`](https://github.com/jaredwilder/erdos142-progression-free) |
+| Erdős #1061 / aliquot-square solutions | [`erdos1061-aliquot-square`](https://github.com/jaredwilder/erdos1061-aliquot-square) |
+| Erdős #271 / Stanley sequences | [`erdos271-stanley-sequences`](https://github.com/jaredwilder/erdos271-stanley-sequences) |
+| Erdős #500 / Turán `(3,4)` | [`erdos500-turan34`](https://github.com/jaredwilder/erdos500-turan34) |
+| Lonely Runner, 13 effective speeds | [`lonely-runner-13`](https://github.com/jaredwilder/lonely-runner-13) |
+| `R(5,5)` 41-vertex circulant | [`ramsey-r55-circulant-41`](https://github.com/jaredwilder/ramsey-r55-circulant-41) |
+| Erdős–Graham #203 finite fibres | [`erdos203`](https://github.com/jaredwilder/erdos203) |
+| Erdős–Graham #203 subgroup/Kummer calculus | [`erdos203-obstruction-calculus`](https://github.com/jaredwilder/erdos203-obstruction-calculus) |
+| Integral point sets | [`integral-point-sets`](https://github.com/jaredwilder/integral-point-sets) |
+| Positional encoding thresholds | [`positional-encoding-thresholds`](https://github.com/jaredwilder/positional-encoding-thresholds) |
+| Constant-GC reverse-complement codes | [`constant-gc-reverse-complement-codes`](https://github.com/jaredwilder/constant-gc-reverse-complement-codes) |
+| Sums of three cubes, `114` | [`sums-three-cubes-114`](https://github.com/jaredwilder/sums-three-cubes-114) |
 
-## The rule
+## Formal mathematics
 
-The release uses this hierarchy:
+Several repositories collect Lean developments directly:
 
-> **focused problem/subject repository → compact theorem/records bank → provenance archive**
+- [`erdos-theorems`](https://github.com/jaredwilder/erdos-theorems) — kernel-checked theorem bank;
+- [`lean-contributions`](https://github.com/jaredwilder/lean-contributions) — larger Lean developments, including Steiner triple systems;
+- [`erdos152`](https://github.com/jaredwilder/erdos152) — 160 formalized Erdős problem statements;
+- [`lean-semantic-blades`](https://github.com/jaredwilder/lean-semantic-blades) — deterministic checks for semantic drift in formalizations;
+- [`prime-gap-admissibility`](https://github.com/jaredwilder/prime-gap-admissibility) — residue-coverage and admissibility formalization.
 
-A problem does not have to be solved before its research program deserves a coherent public home.
+## Finite computation and exact classifications
 
-This archive should answer “where did this come from?” It should not force readers to learn the entire estate before they can understand one piece of mathematics.
+Focused repositories include:
 
-## Large programs mirrored here for provenance
+- [`covering-13-6-3`](https://github.com/jaredwilder/covering-13-6-3);
+- [`binary-sidon-f7`](https://github.com/jaredwilder/binary-sidon-f7);
+- [`ck-sequences`](https://github.com/jaredwilder/ck-sequences);
+- [`rado-equation-avoidance-atlas`](https://github.com/jaredwilder/rado-equation-avoidance-atlas);
+- [`pascal-relation-extremal-atlas`](https://github.com/jaredwilder/pascal-relation-extremal-atlas);
+- [`ramsey-construction-class-eliminations`](https://github.com/jaredwilder/ramsey-construction-class-eliminations);
+- [`three-resource-transition-monoid`](https://github.com/jaredwilder/three-resource-transition-monoid).
 
-### Erdős #738 / triangle-free induced-tree frontier
+## Archive and recovery repositories
 
-The dedicated public home is now [`jaredwilder/erdos738-triangle-free-induced-trees`](https://github.com/jaredwilder/erdos738-triangle-free-induced-trees). It contains the 174-claim research bank, human theorem map, fresh finite verifiers, and the sharp T06–T09 type-support theorem with its parity extremizer. The parent problem remains open.
+Some repositories exist specifically to preserve source history or recover mathematics that was buried in large data stores. They are useful as provenance and discovery layers, but usually not the shortest route to a theorem:
 
-### Erdős–Gyárfás power-of-two cycles
-
-The focused home is [`jaredwilder/erdos-gyarfas-power-of-two-cycles`](https://github.com/jaredwilder/erdos-gyarfas-power-of-two-cycles). The public program contains a **202-card** research bank across ten mathematical families. Its reader-facing structural spine now exposes the cubic-surplus identity, bounded defect kernel, fixed-surplus exceptional core, quotient cycle doubling, and exact elimination of the first two ratio branches. The flagship remains open.
-
-### Caccetta–Häggkvist
-
-The focused home is [`jaredwilder/caccetta-haggkvist-triangles`](https://github.com/jaredwilder/caccetta-haggkvist-triangles). The source program includes exact-boundary kernels, escape/bridge/fan structure, fourth-moment machinery and correction history. The source-supported exact-boundary `C4` lower-bound chain is reader-facing; independent replay/novelty work remains separate and the conjecture remains open.
-
-### Fiber coherence / cycle rank / rank-three kernel
-
-The focused home is [`jaredwilder/fiber-coherence-cycle-rank`](https://github.com/jaredwilder/fiber-coherence-cycle-rank). The program contains relational coherence, CSP structure, unicyclic/cactus kernels, theta collisions and finite cycle-rank classification.
-
-The pure rank-three topology `Q4/T221/D22/K4` is useful infrastructure, but the strongest distinctive source theorem is the exact K4-free relation/CSP realization layer: arbitrary finite binary relations admit K4-free fiber strips, and every finite binary CSP admits a polynomial-size exact K4-free fiber-coherence realization. Historical novelty remains unresolved.
-
-### Erdős #77 / diagonal Ramsey exponential limit
-
-The focused public home is [`jaredwilder/diagonal-ramsey-corridor`](https://github.com/jaredwilder/diagonal-ramsey-corridor), a 23-card theorem/negative-theorem program around thin off-diagonal corridors, inverse homogeneous-set formulations, tensor/rank identities, polarity/mixer constructions and exact route barriers. The parent problem is not claimed solved.
-
-### P6 Erdős–Hajnal
-
-The focused home is [`jaredwilder/p6-erdos-hajnal`](https://github.com/jaredwilder/p6-erdos-hajnal). It contains the 30 Court theorems, negative/candidate banks and the exact local crown-classification chain. Bounded verification is regression evidence, not a proof of the global Erdős–Hajnal target.
-
-### Erdős #142 / progression-free sets
-
-The focused home is [`jaredwilder/erdos142-progression-free`](https://github.com/jaredwilder/erdos142-progression-free), with the reconstructed theorem/route program, exact constructions, barriers and finite certificate targets.
-
-### Erdős #1061 / sigma and aliquot-square solutions
-
-The focused home is [`jaredwilder/erdos1061-aliquot-square`](https://github.com/jaredwilder/erdos1061-aliquot-square). Beyond the compact `(a,2a)` family, the estate contains a primitive-seed generator, ray-scaling theorem, integer verifier, a second large search and rigorous lower-bound coefficients.
-
-The exact **152,803-row primitive-seed CSV** has been recovered locally and hash-matched to the public manifest, but its exact ~17 MB bytes are still awaiting transport into the public subject tree. Do not substitute regenerated bytes for the recovered object.
-
-### Erdős #271 / Stanley sequences and Erdős #500 / Turán (3,4)
-
-The Stanley program is focused at [`jaredwilder/erdos271-stanley-sequences`](https://github.com/jaredwilder/erdos271-stanley-sequences); its reader-facing endpoint is the exact mean-reflection-multiplicity growth dictionary. The Turán program is focused at [`jaredwilder/erdos500-turan34`](https://github.com/jaredwilder/erdos500-turan34), with its inheritance/deletion/excitation/extension/integrality structure. Both parent problems remain open at their stated frontiers.
-
-### Lonely Runner — 13 effective speeds
-
-The focused home is [`jaredwilder/lonely-runner-13`](https://github.com/jaredwilder/lonely-runner-13). Its root now surfaces the exact closed large-prime canonical residue class and the `F_13 → parity certificates → 2-adic descent` proof architecture. Full LRC(13) remains open.
-
-### R(5,5) 41-vertex circulant structure
-
-The focused home is [`jaredwilder/ramsey-r55-circulant-41`](https://github.com/jaredwilder/ramsey-r55-circulant-41). The underlying 41-vertex graph is classical. The estate release concerns its exact internal structure, including the one-affine-class result, explicit self-complementation, exact invariants, and the structural theorem that the order-41 circulant core cannot be retained intact after adding one arbitrary vertex to form an order-42 `(5,5)` Ramsey graph. This is not a new Ramsey lower bound.
-
-## Paper programs
-
-### EG203 / Kummer obstruction program
-
-The canonical paper-series home is [`jaredwilder/eg203-kummer-papers`](https://github.com/jaredwilder/eg203-kummer-papers).
-
-Archive material includes recovered analytic-route papers and formerly anonymous TeX sources. Later authority audits separate exact local/formal theorems and bounded certificates from analytic claims whose proof/citation status needs correction. Do not inherit authority from an unrelated Lean kernel into an analytic paper claim.
-
-### EG203 V-family sieve draft — audit-first
-
-`sieve-preprint/` is a substantial analytic-number-theory draft, but the release audit found a load-bearing local-density mismatch: the exact triggered density is `1/H_p`, while the draft uses a `1/H_p^2` scale in the thin-sieve argument. Its front-door README records the defect and blocks accidental promotion of the current EG203-closure headline.
-
-### Riemann-hypothesis research program
-
-The canonical subject home is [`jaredwilder/riemann-hypothesis`](https://github.com/jaredwilder/riemann-hypothesis).
-
-The current public reading surface includes exact generic method-obstruction theorems, finite-spectrum reconstruction, finite-variable Schur/Toeplitz auxiliary mathematics, finite-polynomial heat-flow dynamics, and explicitly conditional cross-representation results. The canonical forensic court does **not** classify the estate as an RH breakthrough. No generic auxiliary theorem is promoted into a theorem about the actual zeta zeros without the missing zeta-specific bridge.
-
-## Focused subjects that can remain archive-first
-
-Not every useful result needs another repository. Compact child theorems can remain routed through `erdos-proved-lemmas`, exact finite classifications through `combinatorial-records`, and provenance copies here.
-
-The sums-of-three-cubes `k=114` program is no longer a source-recovery example: the historical `S3C_Oracle_114.lean` module has been recovered and published in [`jaredwilder/sums-three-cubes-114`](https://github.com/jaredwilder/sums-three-cubes-114). The equation itself remains open and the historical PARI/raw-search artifacts are still incomplete.
+- [`erdos-ore-findings`](https://github.com/jaredwilder/erdos-ore-findings);
+- [`mathematics-under-the-wrong-filename`](https://github.com/jaredwilder/mathematics-under-the-wrong-filename);
+- [`nested-archive-mathematics`](https://github.com/jaredwilder/nested-archive-mathematics);
+- [`divergent-mirror-mathematics`](https://github.com/jaredwilder/divergent-mirror-mathematics);
+- [`erdos-archive-seam`](https://github.com/jaredwilder/erdos-archive-seam);
+- [`erdos-counterexample-queue`](https://github.com/jaredwilder/erdos-counterexample-queue).
 
 ## Source recovery
 
-Some summaries refer to proof/code/certificate artifacts that are not yet present in the public canonical tree. Those are tracked centrally in:
+A few historical summaries refer to code, proof, or certificate files that have not yet been recovered into the relevant public repository. Those are tracked separately rather than silently reconstructed from memory.
 
-[`jaredwilder/open-math-frontier/SOURCE-RECOVERY-QUEUE.md`](https://github.com/jaredwilder/open-math-frontier/blob/main/SOURCE-RECOVERY-QUEUE.md).
+Examples include selected historical verifier packets and large certificate files whose identity is known but whose exact source bytes are still being transported or recovered.
 
-Current high-confidence examples include:
+## Scope
 
-- the complete original **Erdős #1005 Farey** source packet, whose surviving summary contains a truncated load-bearing identity;
-- the exact **Erdős #1061** `ERDOS1061_PRIMITIVE_SEEDS_200K.csv` public transport;
-- the historical standalone verifier/receipts for the **conference-switching Ramsey-book** campaign;
-- the original **CP-SAT / PySAT models and receipts** for the seven-modulus Erdős–Selfridge finite obstruction.
+This archive is for pure mathematics. Applied biomedical, patent, product, private-data, and proprietary-system material is not part of this repository.
 
-The **PrimeGap Lean source** and the **`k=114` sums-of-three-cubes Lean module** were recovered and published on 2026-09-14; they are no longer missing-source examples.
+For an account-wide navigation layer, see [`open-math-frontier`](https://github.com/jaredwilder/open-math-frontier) and [`erdos-release-index`](https://github.com/jaredwilder/erdos-release-index).
 
-An earlier queue item for `AGI-ZETA-BOUNDED-CLOSE-2026-08-14.zip` was also removed after later Library inspection showed that `AGI-ζ` was an unrelated bounded cross-domain learning packet, not missing Riemann-zeta mathematics.
-
-A historical source can be missing without the theorem statement being meaningless, but the release should say so explicitly and keep trying to recover the evidence.
-
-## Recently routed to clearer homes
-
-Examples include:
-
-- many compact Erdős child theorems → `jaredwilder/erdos-proved-lemmas`;
-- additive/Sidon results (#52, #153, #156, #241) → `jaredwilder/additive-combinatorics-campaigns`;
-- rank-2 Chvátal / #701, finite-field classifications, product/GP-free `[50]`, restricted Ramsey-family exhaustions, the conference-switching Ramsey-book theorem and the seven-modulus odd-covering obstruction → `jaredwilder/combinatorial-records`;
-- #376 Kummer criterion → `jaredwilder/erdos376-successor-frontier`;
-- #503 geometry → `jaredwilder/erdos-lean-remainder`;
-- #595 triangle-cover theory → `jaredwilder/erdos595-barrier-tower`;
-- #835 SQS(20) theory → `jaredwilder/erdos835-lean-audit`;
-- Kirkman/Steiner Lean formalization → `jaredwilder/lean-contributions`;
-- PrimeGap finite-admissibility formalization → `jaredwilder/prime-gap-admissibility`;
-- sums of three cubes `k=114` formal core → `jaredwilder/sums-three-cubes-114`;
-- EG203 paper program → `jaredwilder/eg203-kummer-papers`.
-
-Archive copies remain public so the release chronology is not rewritten after the fact.
-
-## Evidence and scope
-
-A theorem remains a theorem. A finite computation remains finite. A candidate remains a candidate. A correction affects the claim it corrects rather than poisoning unrelated mathematics around it.
-
-Historical novelty is tracked separately from mathematical correctness.
-
-## Applied-IP boundary
-
-Only pure mathematics is intended for this archive. Mixed biomedical, patent, product, private-data, and proprietary-system material remains outside this release unless separately cleared.
-
-See the publication boundary in `jaredwilder/open-math-frontier`.
-
-## Wider release
-
-- release/navigation hub: `jaredwilder/open-math-frontier`;
-- Erdős-facing index: `jaredwilder/erdos-release-index`;
-- provenance mine: `jaredwilder/msl-ore-estate`.
-
-## License
-
-Apache-2.0 for repository-authored material unless a file says otherwise. Upstream material retains its own terms.
+Author: Jared Wilder. License: Apache-2.0 for repository-authored material unless a file states otherwise.
