@@ -29,7 +29,7 @@ It described process rather than mathematics and nothing in the results depends 
 | `R681-SLICE-JET-STEPANOV.tex` | 323 | **skeleton**, by its own subtitle |
 | `R682-GAMMA-FIBER-LOCAL-DENSITY.tex` | **671** | advance; credits a character identity found in an external audit |
 | `R705-LATTICE-LARGE-SIEVE-FOR-GAMMA-D.tex` | 270 | attempt at a named gap |
-| `R712-PAIRWISE-KUMMER-LARGE-SIEVE-CLOSE.tex` | 254 | attempt at a single open gate |
+| `R712-PAIRWISE-KUMMER-LARGE-SIEVE-CLOSE.tex` | 265 | attempt at a single open gate; the two steps that fail are named on page 1 |
 
 ## What each one is
 
@@ -48,7 +48,8 @@ than absorbing it silently, which is the right way to handle an outside contribu
 left open by R704.
 
 **R712 — Closing the Pairwise Coefficient-Fiber Kummer Large Sieve.** An attempt at the single open
-gate left by R711.
+gate left by R711. On 21 December 2026 Jared Wilder added a correction naming the two steps that fail and what a repair
+would need.
 
 ## Why these are published as-is
 
