@@ -446,11 +446,11 @@ $$
 C \;\ll\; (\log X)^{-A} \cdot N_\phi(X)
 $$
 since $N_\phi(X) = (\log X)^2$ dominates $C$ for $X$ sufficiently large.
-\end{lemma>
+\end{lemma}
 
 \begin{remark}[Status of Lemma~\ref{lem:BV-sufficient} hypothesis]
 The empirical R699 data $\max_m |S_m(1000)| = 0.601$ across 667 values of $m$ is consistent with the absolute bound hypothesis. A theoretical proof of $|T_m(Q) - M(Q)| = O(1)$ uniform in $m$ would close the prime-modulus contribution to BV-Kummer unconditionally. This is now the most concrete next sub-problem: prove (or disprove) the absolute bound at the prime-modulus level.
-\end{remark>
+\end{remark}
 
 \begin{lemma}[Squarefree extension sparsity]\label{lem:sqfree-sparse}
 For squarefree $d$ coprime to $6$, $\Delta_m(d) \neq 0$ only if at least one prime divisor $q \mid d$ satisfies $|\Gamma_q| < q - 1$ (i.e., $q$ is in the joint-Artin exceptional set, a subset of $\mathcal{E}^{\mathrm{Pap}}$ under stronger Pappalardi/Artin assumptions). The density of such squarefree $d \le D$ is bounded by:
@@ -460,11 +460,11 @@ $$
 \frac{|\mathcal{E}_{\rm jA}(D)|}{D},
 $$
 where $\mathcal{E}_{\rm jA}(D) = \{q \le D : |\Gamma_q| < q - 1\}$ has positive but bounded density in primes by Pappalardi-Artin-style theorems.
-\end{lemma>
+\end{lemma}
 
 \begin{proof}
 \textbf{CORRECTION per R700 audit:} the claim ``every $\Gamma_{q_i} = \mathbb{F}_{q_i}^*$ implies $\Gamma_d = G_d$'' is FALSE for non-coprime $n_i = q_i - 1$ due to CRT-synchronization defects (R700.1). The corrected statement requires additionally that the $n_i$ be pairwise coprime, which is the content of Lemma~\ref{lem:2-torsion} below.
-\end{proof>
+\end{proof}
 
 \begin{lemma}[Universal 2-torsion synchronization defect]\label{lem:2-torsion}
 Let $d = q_1 q_2 \cdots q_r$ be squarefree with $r \ge 2$ prime factors, each $q_i \ge 5$ odd, and each satisfying local-full $\Gamma_{q_i} = \mathbb{F}_{q_i}^*$ (i.e., both $2$ and $3$ are primitive roots mod $q_i$). Then
@@ -472,7 +472,7 @@ $$
 \kappa(d) = [G_d : \Gamma_d] \;\ge\; 2^{r - 1}.
 $$
 In particular, for $r = 2$, $\kappa(d) \ge 2$.
-\end{lemma>
+\end{lemma}
 
 \begin{proof}
 For each $i$, choose a primitive root $g_i$ of $\mathbb{F}_{q_i}^*$ and write
@@ -488,15 +488,15 @@ Hence $L_d \otimes \mathbb{F}_2 \subseteq \langle (1, 1, \ldots, 1) \rangle$, a 
 $$
 \kappa(d) \;\ge\; [\mathbb{F}_2^r : L_d \otimes \mathbb{F}_2] \;\ge\; 2^{r-1}. \qedhere
 $$
-\end{proof>
+\end{proof}
 
 \begin{remark}[Empirical R700-VERIFY]
 For all 45 pairs $(q_1, q_2)$ of primes $\le 200$ both having $2, 3$ as primitive roots (the set $\{5, 19, 29, 53, 101, 139, 149, 163, 173, 197\}$), the empirical $\kappa(q_1 q_2) \in \{2, 4\}$, confirming $\kappa \ge 2$ uniformly. The cases with $\kappa = 4$ correspond to deeper $\ell$-primary sharing beyond just $\ell = 2$. \hfill(File: \texttt{r700\_lattice\_synchronization\_verify.{py,json}}.)
-\end{remark>
+\end{remark}
 
 \begin{corollary}[Lemma R700.1 vacuous for $r \ge 2$ all odd]
 If all prime factors $q_i$ of $d$ are odd and $\ge 5$, then $\gcd(n_i, n_j) \ge 2$ for all $i \ne j$. Hence the hypothesis of Lemma R700.1 (pairwise coprime $n_i$) is impossible for $r \ge 2$, and $\Delta_m(d)$ \emph{cannot} vanish identically on squarefree $d$ with $r \ge 2$ prime factors via local-full alone.
-\end{corollary>
+\end{corollary}
 
 \begin{lemma}[Lemma 14 --- $\ell$-primary defect generalization]\label{lem:ell-primary}
 Let $d = q_1 \cdots q_r$ be squarefree with $r \ge 2$ prime factors, each $q_i \ge 5$ odd and local-full. For each prime $\ell \mid \gcd(n_1, \ldots, n_r)$, let $\rho_\ell(d) \in \{0, 1, 2\}$ denote the $\mathbb{F}_\ell$-rank of the $2 \times r$ matrix
@@ -507,11 +507,11 @@ Then the $\ell$-primary component of the synchronization index satisfies
 $$
 \kappa_\ell(d) \;\ge\; \ell^{r - \rho_\ell(d)}.
 $$
-\end{lemma>
+\end{lemma}
 
 \begin{proof}
 The projection $L_d \to \mathbb{F}_\ell^r$ has image of $\mathbb{F}_\ell$-dimension at most $\rho_\ell(d)$ by definition. Hence the index of $L_d \otimes \mathbb{F}_\ell$ inside $\mathbb{F}_\ell^r$ is $\ge \ell^{r - \rho_\ell(d)}$. Since $\kappa_\ell(d)$ majorizes this $\mathbb{F}_\ell$-cokernel size, the bound follows.
-\end{proof>
+\end{proof}
 
 \begin{remark}
 \textbf{For $\ell = 2$}: local-full forces $u_i, v_i$ odd for all $i$, so both rows reduce to $(1, 1, \ldots, 1) \bmod 2$, giving $\rho_2 = 1$ and $\kappa_2(d) \ge 2^{r-1}$. This recovers Lemma~\ref{lem:2-torsion}.
@@ -519,7 +519,7 @@ The projection $L_d \to \mathbb{F}_\ell^r$ has image of $\mathbb{F}_\ell$-dimens
 \textbf{For $\ell \ge 3$}: generically $\rho_\ell = 2$ (rank-full), giving the trivial bound $\kappa_\ell \ge 1$. Non-trivial $\ell$-primary defects ($\rho_\ell < 2$) occur when $(u_i)_i$ and $(v_i)_i$ are $\mathbb{F}_\ell$-parallel.
 
 \textbf{Empirical R701-VERIFY} ($\ell = 3$, $r = 2$): local-full primes with $3 \mid q-1$ in $[5, 200]$ are $\{19, 139, 163\}$; the 2 pairs all have $\rho_3 = 2$, hence Lemma~\ref{lem:ell-primary} predicts $\kappa_3 \ge 1$ (trivial), and indeed actual $\kappa_3 = 1$. The non-trivial $\kappa = 4$ cases in R700 data come from \emph{higher 2-torsion} (rank-drop modulo $4$ or $8$ rather than at $\ell = 3$). \hfill(File: \texttt{r701\_ell\_primary\_defect.{py,json}}.)
-\end{remark>
+\end{remark}
 
 %% ===================================================================
 \section{Lemma --- Distribution formula (R685)}

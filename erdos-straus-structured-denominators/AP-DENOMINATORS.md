@@ -94,7 +94,7 @@ Also
 D-3(a^2-d^2)=2d^2,
 \]
 
-and `gcd(D,d)=1`, so
+and `gcd(a^2-d^2,d)=gcd(a^2,d)=1`, so `gcd(D,a^2-d^2)=gcd(2d^2,a^2-d^2)=gcd(2,a^2-d^2)`. Hence
 
 \[
 \gcd(D,a^2-d^2)\mid2.
@@ -143,3 +143,8 @@ The universal authority comes from the symbolic proof above, not from the finite
 The 2026-07-27 search examined exact formulas/phrases and nearby literature, including Elsholtz–Tao on general Erdős–Straus solution counts and Jianu–Popescu on Egyptian fractions with arithmetic-progression denominators. No equivalent exact three-term `4/n` classification, parity split, uniqueness theorem, or primitive-triple corollary was located.
 
 That search cannot exclude unpublished, inaccessible, obscure, or poorly indexed prior work. A later collision changes the novelty label, not the mathematical proof.
+
+## Correction, 21 December 2026
+
+**Jared Wilder.** An earlier version of the proof used `gcd(D,d)=1`, which fails when `3` divides `d` (for example
+`a=4`, `d=3` gives `D=39`). The step now uses `gcd(a^2-d^2,d)=1`. The theorem and its formulas are unchanged.

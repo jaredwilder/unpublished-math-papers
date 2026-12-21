@@ -110,7 +110,7 @@ For $Q \geq 2$:
 \;\ll\;
 \sum_{q \leq Q} \frac{1}{|\Gamma_q|}.
 \]
-\end{lemma>
+\end{lemma}
 
 \begin{proof}
 The inner sum has size at most $\kappa(q) - 1$ (where $\kappa(q) = (q-1)/|\Gamma_q|$). So
@@ -119,7 +119,7 @@ $|\sum_{\chi \neq \chi_0} \chi(c)|^2 \le (\kappa(q) - 1)^2$. Sum over $q$:
 \sum_q \frac{(\kappa(q) - 1)^2}{\varphi(q)} \leq \sum_q \frac{\kappa(q)^2}{q - 1} = \sum_q \frac{(q-1)}{|\Gamma_q|^2} \ll \sum_q \frac{1}{|\Gamma_q|}
 \]
 using $\kappa(q) = (q-1)/|\Gamma_q|$ and $|\Gamma_q| \leq q-1$.
-\end{proof>
+\end{proof}
 
 \begin{corollary}[Pappalardi-controlled prime-modulus large sieve]\label{cor:prime-LS-Pappalardi}
 For $\theta_2 \leq 1$ and $|\beta_s| \leq \tau(s)^B$:
@@ -129,7 +129,7 @@ For $\theta_2 \leq 1$ and $|\beta_s| \leq \tau(s)^B$:
 \tau(X)^{O(B)} \cdot \left(X^{\theta_2 \cdot 11/12 + \eps} + X^{\theta_2 \cdot 1/2 + \eps}\right)
 \]
 unconditionally, using Pappalardi's $|\{s \leq S : |\Gamma_s| \leq s^{1/2}\}| \ll S^{11/12+\eps}$ split.
-\end{corollary>
+\end{corollary}
 
 \begin{proof}
 Split the $s$-sum by Pappalardi-good ($|\Gamma_s| \geq s^{1/2}$) and Pappalardi-bad. On good: $\kappa(s) = (s-1)/|\Gamma_s| \leq s^{1/2}$, hence $|\sum \chi(c)|^2 \leq (s^{1/2})^2 = s$, and total contribution is at most $\sum_{s \leq X^{\theta_2}} 1 \cdot s/\varphi(s) \ll X^{\theta_2 + \eps}$. (Note: this is the TRIVIAL bound; cancellation is needed for the BVK target rate $(\log X)^{-A}$.)
@@ -137,13 +137,13 @@ Split the $s$-sum by Pappalardi-good ($|\Gamma_s| \geq s^{1/2}$) and Pappalardi-
 For Pappalardi-bad: density $\ll S^{11/12+\eps}$. Each contributes at most $(\kappa)^2 \cdot s/\varphi(s) \leq s$. Total $\ll X^{\theta_2 \cdot 11/12 + \eps}$.
 
 Combined: $X^{\theta_2 \cdot 1 + \eps}$ from good (trivial) + $X^{\theta_2 \cdot 11/12 + \eps}$ from bad.
-\end{proof>
+\end{proof}
 
 \begin{warning}[The trivial bound is insufficient]
 Corollary~\ref{cor:prime-LS-Pappalardi} gives only $X^{\theta_2}$ bound on the squared sum, hence $X^{\theta_2/2}$ on the absolute sum. This is FAR larger than $(\log X)^{-A}$. The trivial $|\chi(c)| = 1$ bound is the obstacle — we need cancellation across $\chi$.
 
 \textbf{Genuine cancellation must come from the SIGNS of $\chi(c)$ as $c = -m^{-1}$ is FIXED and $\chi$ varies}. For fixed $c$, the values $\chi(c)$ for $\chi \in \widehat{H_q}$ form a subgroup of roots of unity, and the SUM is exactly $|\widehat{H_q}| \cdot \mathbf{1}_{c \in \Gamma_q}$ minus the principal character (which equals 1).
-\end{warning>
+\end{warning}
 
 \begin{proposition}[Exact prime-modulus identity]\label{prop:prime-exact}
 For prime $q$, $c \in G_q$:
@@ -151,11 +151,11 @@ For prime $q$, $c \in G_q$:
 \sum_{\chi \in \widehat{H_q}, \chi \neq \chi_0} \chi(c)
 = \kappa(q) \mathbf{1}_{c \in \Gamma_q} - 1.
 \]
-\end{proposition>
+\end{proposition}
 
 \begin{proof}
 $\sum_{\chi \in \widehat{H_q}} \chi(c) = |\widehat{H_q}| \mathbf{1}_{c \in \Gamma_q} = \kappa(q) \mathbf{1}_{c \in \Gamma_q}$ by orthogonality on $G_q/\Gamma_q$. Subtract the principal term $1$.
-\end{proof>
+\end{proof}
 
 So $|\sum_{\chi \neq \chi_0} \chi(c)| = |\kappa(q) - 1|$ if $c \in \Gamma_q$, else $1$. This is NOT a cancellation result — it's the orthogonality identity.
 
@@ -181,7 +181,7 @@ where $T_m^\lambda$ is the membership-weighted sum (Lemma 9 generalized to $\lam
 T_m^\lambda(Q) - M^\lambda(Q) \ll (\log X)^{-A}
 \]
 i.e.\ the membership-weighted sum $T_m^\lambda(Q) = \sum_{-m^{-1} \in \Gamma_q} \lambda_q/|\Gamma_q|$ tracks the unconditional Mertens-style sum $M^\lambda(Q) = \sum_q \lambda_q/\varphi(q)$.
-\end{theorem>
+\end{theorem}
 
 This is exactly Lemma 9 + Lemma 10 from earlier (the Mertens-membership reformulation), now generalized to well-factorable weights.
 
@@ -217,19 +217,19 @@ Neither (a) nor (b) is supplied by the listed unconditional tools without additi
 
 \begin{theorem}[Closing chain, conditional]\label{thm:closing-conditional}
 Assume the lattice large sieve \eqref{eq:LLS} holds. Then for every $m$ coprime to 6, $A(m)$ is infinite, and Erd\H{o}s--Graham \#203 has a negative resolution.
-\end{theorem>
+\end{theorem}
 
 \begin{proof}
 This is R704 Theorem 4.1.
-\end{proof>
+\end{proof}
 
 \begin{theorem}[Unconditional density-zero, Tier 1]\label{thm:tier-1}
 Without the lattice large sieve, the second-moment + Pappalardi + CRT-independence (Lemmas 6, 7, 8) give an unconditional density-zero result: the set of $m$ coprime to 6 with $A(m)$ finite has natural density zero with explicit rate $(\log M)^{-c}$.
-\end{theorem>
+\end{theorem}
 
 \begin{proof}
 Use Corollary~\ref{cor:density-zero-variance} of R704 + Iwaniec-Kowalski Ch. 17 second-moment NEG-203 sieve.
-\end{proof>
+\end{proof}
 
 \section{The next concrete sub-problem}
 
@@ -241,7 +241,7 @@ For fixed $c = -m^{-1}$ and any $A > 0$, there exist $\theta > 1/2$, $B$ such th
 \sum_{d \leq X^\theta} \frac{\lambda_d}{\varphi(d)} \sum_{\chi \in \widehat{H_d}, \chi \neq \chi_0} \chi(c)
 \ll_A (\log X)^{-A}.
 \]
-\end{conjecture>
+\end{conjecture}
 
 This is equivalent to LLS by Proposition~\ref{prop:BVK-from-LLS} of R704.
 

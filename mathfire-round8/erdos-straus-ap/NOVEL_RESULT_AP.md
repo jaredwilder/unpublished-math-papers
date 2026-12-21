@@ -42,7 +42,7 @@ Coprimality gives `gcd(D,a)=1`. Also
 D-3(a^2-d^2)=2d^2,
 \]
 
-and `gcd(D,d)=1`, so `gcd(D,a²-d²)` divides 2. The exact gcd
+and `gcd(a²-d²,d)=1`, so `gcd(D,a²-d²)=gcd(2d²,a²-d²)=gcd(2,a²-d²)` divides 2. The exact gcd
 
 \[
 \gcd(D,4a(a^2-d^2))
@@ -55,3 +55,8 @@ The reduced AP parameters are recovered from `g=gcd(x,y,z)`, `a=y/g`, and `d=(z-
 ## Independent replay
 
 `verification/erdos_straus_ap_independent.py` imports no MathFire package code and checks the identities, gcd lemma, minimal scale, construction, and recovery over 76,115 coprime parameter pairs and 456,690 solutions.
+
+## Correction, 21 December 2026
+
+**Jared Wilder.** The divisibility step now uses `gcd(a²-d²,d)=1`. The earlier line `gcd(D,d)=1` fails when `3` divides
+`d`. The theorem is unchanged.
